@@ -167,6 +167,10 @@ Paragraf 8 definuje päť kvalitatívnych atribútov riadne vedeného účtovní
 
 Preukázateľnosť (odsek 4) je previazaná s § 32 (preukázateľnosť účtovného záznamu) a s vykonaním inventarizácie — bez fyzickej a dokladovej inventarizácie majetku a záväzkov nemožno účtovníctvo považovať za preukázateľné, čo má zásadný význam v daňových konaniach, kde správca dane často práve na absenciu riadnej inventarizácie zakladá spochybnenie základu dane. Zrozumiteľnosť (odsek 5) vyžaduje, aby bolo z účtovných záznamov spoľahlivo a jednoznačne určiteľné, o aký účtovný prípad ide, aj s ohľadom na použité účtovné metódy — v praxi ide napríklad o dostatočný textový popis účtovného prípadu na doklade a v zápise. Trvalosť (odsek 6) sa viaže na schopnosť účtovnej jednotky zabezpečiť nezmeniteľnosť a dostupnosť záznamov po celú dobu ich spracovania a zákonom stanovenej úschovy (§ 31 až 36) — táto požiadavka má osobitný praktický dosah na elektronické vedenie účtovníctva, kde musí byť zabezpečená ochrana pred neoprávnenou zmenou dát (napríklad prostredníctvom uzamykania období v účtovnom softvéri alebo elektronického podpisu). Nesplnenie ktoréhokoľvek z týchto piatich atribútov môže viesť ku kvalifikácii účtovníctva ako nesprávneho, neúplného, nepreukázateľného, nezrozumiteľného alebo nespĺňajúceho požiadavku trvalosti, čo je v zmysle § 38 samostatnou skutkovou podstatou správneho deliktu s pokutou až do výšky 3 % z hodnoty majetku vykázaného v súvahe.
 
+**Správnosť účtovníctva a podklad pre daňové priznanie.** Pri preskúmaní nároku na odpočítanie DPH Najvyšší súd spojil požiadavku vedenia účtovníctva podľa účtovných aj ďalších predpisov s významom údajov pre daňové priznanie. Pri faktúre skúmal, či údaje na nej zodpovedajú obchodnému prípadu. Samotný následný predaj tovaru túto otázku nevyriešil.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/91/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=150130), ECLI:SK:NSSR:2017:6014200874.1.*
+
 ### § 9
 
 > Účtovné sústavy
@@ -198,6 +202,14 @@ Odsek 3 upravuje mechanizmus prechodu medzi sústavami — prechod (povinný aj 
 Paragraf 10 ustanovuje šesť povinných náležitostí účtovného dokladu, ktorý zákon definuje ako preukázateľný účtovný záznam — teda nie hocijaký doklad, ale taký, ktorý spĺňa kritériá preukázateľnosti podľa § 32. Ide o slovné a číselné označenie (identifikátor dokladu umožňujúci jeho jednoznačné dohľadanie), vecný obsah a označenie účastníkov (kto, čo, s kým), peňažnú sumu alebo cenu za jednotku a množstvo, dátum vyhotovenia, prípadný odlišný dátum uskutočnenia účtovného prípadu (relevantný napríklad pri faktúrach vystavených neskôr, než bola dodávka fakticky uskutočnená) a napokon podpisový záznam zodpovednej osoby — s výnimkou, ak je overenie zabezpečené iným spôsobom podľa § 32 ods. 3 (napríklad automatizovaným technickým prostriedkom pri elektronickom spracovaní). V praxi je absencia ktorejkoľvek z náležitostí formálnym nedostatkom, ktorý môže — najmä v kombinácii s ďalšími indíciami — viesť správcu dane k spochybneniu, či doklad vôbec preukazuje deklarovaný účtovný prípad, s dôsledkom neuznania nákladu na daňové účely.
 
 Odsek 2 zakotvuje časovú zásadu bezodkladného vyhotovenia dokladu po zistení skutočnosti, ktorá sa ním preukazuje — doklady sa teda nemajú vyhotovovať dodatočne s odstupom, ale priebežne, čo súvisí s požiadavkou na priebežné vedenie účtovných zápisov podľa § 11 ods. 2. Požiadavka, aby doklad umožňoval určiť obsah každého jednotlivého účtovného prípadu spôsobom podľa § 8 ods. 5 (zrozumiteľnosť), znamená, že aj pri hromadných alebo štandardizovaných dokladoch (napríklad pokladničné doklady, výpisy z bankového účtu) musí byť z obsahu dokladu alebo pripojenej dokumentácie zrejmé, o aký konkrétny hospodársky úkon ide.
+
+**Čo potvrdzuje podpis pri účtovaní nákupu.** V spore o daňové výdavky na nákup zlata súd vysvetlil význam podpisu podľa vtedy citovanej úpravy. Zodpovedná osoba mala mať hodnoverné vedomosti o dodaní. Mohla ich získať vlastnou účasťou alebo informáciou od zodpovednej osoby, o ktorej nemala pochybnosti. Súd spojil podpis s prvotnou kontrolou oprávnenosti výdavku (bod 44).
+
+*NS SR, rozsudok zo dňa 25. 4. 2017, [1Sžf/80/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=148112), ECLI:SK:NSSR:2017:5015200618.1.*
+
+**Obsah dokladu a zodpovednosť za účtovný prípad.** Pri preverovaní viacerých nadmerných odpočtov súd vychádzal z vtedajších požiadaviek na opis prípadu, označenie účastníkov a podpisové záznamy. Vysvetlil, že faktúra slúži ako účtovný doklad a údaje z účtovníctva tvoria podklad priznania k DPH. Podpis zodpovednej osoby spojil s hodnovernými vedomosťami o plnení.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/22/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=150927), ECLI:SK:NSSR:2017:6014201706.1.*
 
 ### § 11
 
